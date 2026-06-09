@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishandhi M | Portfolio</title>
+
+    <!-- Connect CSS File -->
+    <link rel="stylesheet" href="stylenew.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <header>
+        <h1>Nishandhi M</h1>
+        <p>Computer Science Engineering Student & Aspiring Web Developer</p>
+
+        <button id="theme-toggle">🌙 Toggle Theme</button>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer Science and Engineering student passionate
+                about Python programming, web development, and building
+                real-world software solutions.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Portfolio Website</h3>
+                <p>A responsive personal portfolio built using HTML5 and CSS3.</p>
+            </article>
+
+            <article>
+                <h3>Student Management System</h3>
+                <p>A Python-based application for managing student records.</p>
+            </article>
+
+            <article>
+                <h3>Resume Analyzer</h3>
+                <p>An AI-powered tool for analyzing resumes.</p>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nishandhi M. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const toggleBtn = document.getElementById("theme-toggle");
+
+        toggleBtn.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+        });
+    </script>
+
+</body>
+</html>
